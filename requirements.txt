@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+scikit-learn
+mlxtend
+matplotlib
+seaborn
+plotly
+streamlit
+mysql-connector-python
+openpyxl
